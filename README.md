@@ -1,83 +1,129 @@
-<h1 align="left">Hi there 👋, I'm Rakesh Vadnala</h1>
+<h1 align="center">Hi 👋, I'm Rakesh Vadnala</h1>
 
-![Visitor Count](https://komarev.com/ghpvc/?username=rakeshvadnala&color=58a6ff&style=flat-square&label=Profile+Views)
+<p align="center">
+  <b>IAM & Identity Governance Professional</b><br/>
+  SailPoint IdentityIQ · Saviynt IGA · CyberArk · Java · Python
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=500&lines=IAM+Professional;SailPoint+IdentityIQ+Expert;Saviynt+IGA+Engineer;CyberArk+Specialist;Identity+Governance+Architect)](https://git.io/typing-svg)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rakeshvadnala&color=58a6ff&style=for-the-badge&label=Profile+Views" alt="Profile views" />
+  <a href="https://rakeshvadnala.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/rakeshvadnala"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
----
-
-I'm an Identity and Access Management (IAM) professional specializing in designing, developing, and implementing end-to-end identity governance solutions using **SailPoint IdentityIQ** and **Saviynt IGA**.
-
-My core IAM expertise includes user and role management, access reviews, RBAC, policy enforcement, provisioning/deprovisioning, and full identity lifecycle management across Joiner, Mover, and Leaver (JML) processes. I have extensive experience in application onboarding across Active Directory, JDBC, LDAP, web services, Linux Direct, Cloud Gateway, MSSQL, and SCIM 2.0 — along with deep knowledge of SailPoint modules including Compliance Manager, Lifecycle Manager, and Password Management.
-
-I have good knowledge of **CyberArk PAS**, spanning Enterprise Vault, Privileged Session Manager, and Central Policy Manager. Beyond IAM, I have a keen interest in **Arduino and IoT**, with practical experience in embedded systems development.
-
----
-
-### 📜 Certifications
-
-📜 SailPoint Identity Security Leader  
-📜 Saviynt Certified IGA Professional (SCIP)  
-📜 CyberArk Trustee  
-📜 Splunk SIEM Basics  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=IAM+and+Identity+Governance+Professional;SailPoint+IdentityIQ+Expert;Saviynt+IGA+Engineer;CyberArk+Privilege+Access+Specialist;Java+%7C+Python+%7C+REST+API+Developer)](https://git.io/typing-svg)
 
 ---
 
-### 🏆 Profile Trophies
+## 👨‍💻 About Me
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=rakeshvadnala&theme=onedark&row=1&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
+I’m an **Identity and Access Management (IAM)** professional specializing in the design, development, and implementation of identity governance solutions using **SailPoint IdentityIQ** and **Saviynt IGA**.
+
+- Identity lifecycle: **Joiner, Mover, and Leaver (JML)**
+- Provisioning and deprovisioning across enterprise applications
+- Role-based access control, access reviews, segregation of duties, and policy enforcement
+- Application onboarding across Active Directory, JDBC, LDAP, web services, Linux Direct, MSSQL, and SCIM 2.0
+- SailPoint modules: **Compliance Manager, Lifecycle Manager, and Password Management**
+- Privileged access knowledge across **CyberArk Enterprise Password Vault, PSM, and CPM**
+- Practical experience in Java, Python, REST/SOAP APIs, SQL, BeanShell, HTML, CSS, and JavaScript
+- Additional interests in **IoT, Arduino, cybersecurity, and browser-based developer tools**
 
 ---
 
-### 📊 GitHub Stats
+## 🚀 Featured Projects
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=rakeshvadnala&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakeshvadnala&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+| Project | Description | Technology |
+|---|---|---|
+| [**Identity Attribute Dashboard Plugin**](https://github.com/rakeshvadnala/identity-attribute-dashboard-plugin) | IdentityIQ dashboard plugin that visualizes identity populations by type, with live charts, drill-down views, CSV export, and dark mode. | SailPoint IdentityIQ, JavaScript, CSS |
+| [**SaviREST Connector Validator**](https://github.com/rakeshvadnala/savirest-connector-validator) | REST connector validation utility for Saviynt IGA environments. | Python, REST APIs |
+| [**Toolbench**](https://github.com/rakeshvadnala/toolbench) | Offline-first, browser-based developer utility toolkit with a lightweight IDE-inspired interface. | HTML, CSS, JavaScript |
+| [**Todo**](https://github.com/rakeshvadnala/todo) | Modern offline-first Kanban task manager with drag-and-drop, subtasks, progress tracking, dark mode, and LocalStorage persistence. | HTML, CSS, JavaScript |
+| [**Phrase**](https://github.com/rakeshvadnala/phrase) | A TypeScript project published for everyday use and experimentation. | TypeScript |
+| [**Bills**](https://github.com/rakeshvadnala/bills) | JavaScript-based personal billing or expense project. | JavaScript |
+| [**Arduino Projects**](https://github.com/rakeshvadnala/arduinoprojects) | Educational embedded systems and Arduino projects. | C++ |
+
+Explore all repositories: [github.com/rakeshvadnala](https://github.com/rakeshvadnala?tab=repositories)
+
+---
+
+## 🧰 IAM & Engineering Stack
+
+### Identity and Security
+
+![SailPoint IdentityIQ](https://img.shields.io/badge/SailPoint-IdentityIQ-2563EB?style=for-the-badge)
+![Saviynt IGA](https://img.shields.io/badge/Saviynt-IGA-00A1E0?style=for-the-badge)
+![CyberArk PAS](https://img.shields.io/badge/CyberArk-PAM-0066B3?style=for-the-badge)
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![SCIM 2.0](https://img.shields.io/badge/SCIM_2.0-0052CC?style=for-the-badge)
+![LDAP](https://img.shields.io/badge/LDAP-003366?style=for-the-badge)
+
+### Languages, APIs & Platforms
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![BeanShell](https://img.shields.io/badge/BeanShell-FF6F00?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=postman&logoColor=white)
+![SOAP](https://img.shields.io/badge/SOAP-6DB33F?style=for-the-badge)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+
+---
+
+## 📜 Certifications
+
+- SailPoint Identity Security Leader
+- Saviynt Certified IGA Professional (SCIP)
+- CyberArk Trustee
+- Splunk SIEM Basics
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rakeshvadnala&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakeshvadnala&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top languages" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=rakeshvadnala&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rakeshvadnala&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
 </p>
 
 ---
 
-### 🔥 GitHub Streak
+## 🏆 Profile Trophies
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=rakeshvadnala&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
----
-
-### 📈 Activity Graph
-
-[![Rakesh's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rakeshvadnala&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=rakeshvadnala&theme=onedark&row=1&no-frame=true&margin-w=10" alt="GitHub trophies" />
+  </a>
+</p>
 
 ---
 
-### 🛠️ Languages & Skills
+## 🌐 Connect with Me
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![BeanShell](https://img.shields.io/badge/BeanShell-FF6F00?style=flat-square&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square&logo=postman&logoColor=white)
-![SOAP](https://img.shields.io/badge/SOAP-6DB33F?style=flat-square&logoColor=white)
-![SCIM](https://img.shields.io/badge/SCIM_2.0-0052CC?style=flat-square&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+<p align="center">
+  <a href="https://rakeshvadnala.github.io"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=github&logoColor=white" alt="Website" /></a>
+  <a href="https://linkedin.com/in/rakeshvadnala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/rakeshvadnala"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/rakeshvadnala"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
----
+<p align="center">
+  <img src="https://www.hackthebox.eu/badge/image/146863" alt="Hack The Box badge" />
+</p>
 
-### 🌐 Connect with me
-
-[![Website](https://img.shields.io/badge/Website-000000?style=flat-square&logo=github&logoColor=white)](https://rakeshvadnala.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rakeshvadnala)
-[![Twitter](https://img.shields.io/badge/Twitter-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/rakeshvadnala)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/rakeshvadnala)
-
----
-
-<img src="http://www.hackthebox.eu/badge/image/146863" alt="Hack The Box">
-
----
-
-<h4 align="left">"Life always offers you a second chance — don't lose it."</h4>
+<h3 align="center">“Life always offers you a second chance — don't lose it.”</h3>
